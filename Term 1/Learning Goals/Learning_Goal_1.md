@@ -184,24 +184,33 @@ Implementation Intentions – Peter Gollwitzer (1999).
 
 _Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
 GitHub renders this automatically - you do not need any extra software._
-
 ```mermaid
 gantt
-    title Learning Goal 1 - Timeline
+    title Learning Goal 1 - Time Management and Procrastination
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    section Preparation
+    Supervisor approval           :milestone, a1, 2026-12-04, 0d
+    Create Excel logbook          :a2, 2026-12-04, 3d
+    Baseline measurement          :a3, 2026-12-04, 7d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Research
+    Research theoretical methods  :b1, 2026-12-07, 7d
+    Develop weekly routine        :b2, 2026-12-07, 7d
 
-    section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    section Implementation
+    Apply time management methods :c1, 2026-12-14, 2027-01-17
+    Register working hours        :c2, 2026-12-14, 2027-01-17
+    Monitor weekly KPIs           :c3, 2026-12-14, 2027-01-17
+    Weekly PDCA improvements      :c4, 2026-12-14, 2027-01-17
+
+    section Evaluation
+    Compare baseline and results  :d1, 2027-01-11, 7d
+    Final reflection              :d2, 2027-01-11, 7d
+    Portfolio submission          :milestone, d3, 2027-01-18, 0d
+```
+
 ```
 
 ---
